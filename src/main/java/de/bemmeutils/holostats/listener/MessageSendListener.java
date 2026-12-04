@@ -16,7 +16,7 @@ public class MessageSendListener implements MessageSendEvent {
     public boolean onSend(String message) {
         String[] args = message.trim().split(" ");
         if (args[0].equalsIgnoreCase("/umsatz")) {
-            if (args.length >= 2) return onSend("/ggstats umsatz info " + args[1]);
+            if (args.length >= 2) return onSend("/exestats umsatz info " + args[1]);
             List<Wager> top = Addon.getJsonUtil().getAllWagers();
             if (top.isEmpty()) {
                 LabyMod.getInstance().displayMessageInChat("§cEs hat noch niemand Umsatz gemacht!");
@@ -31,7 +31,7 @@ public class MessageSendListener implements MessageSendEvent {
             LabyMod.getInstance().displayMessageInChat(String.format("§eGesamt: §a%s$ §evon §a%d §eSpielern", Helper.getNUMBER_FORMAT().format(total), top.size()));
             return true;
         }
-        if (!args[0].equalsIgnoreCase("/ggstats")) return false;
+        if (!args[0].equalsIgnoreCase("/exestats")) return false;
         if (args.length < 2) {
             sendUsageMessage();
             return true;
@@ -229,20 +229,20 @@ public class MessageSendListener implements MessageSendEvent {
 
     private void sendUsageMessage() {
         LabyMod.getInstance().displayMessageInChat("§1");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats jackpot add <Preis>");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats jackpot edit <Preis> <Anzahl> <Spieler>");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats jackpot remove <Preis>");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats jackpot list");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats jackpot add <Preis>");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats jackpot edit <Preis> <Anzahl> <Spieler>");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats jackpot remove <Preis>");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats jackpot list");
         LabyMod.getInstance().displayMessageInChat("§2");
         LabyMod.getInstance().displayMessageInChat("§e/umsatz §7- Top 10 + Gesamtumsatz");
         LabyMod.getInstance().displayMessageInChat("§e/umsatz <Spieler> §7- Umsatz eines Spielers");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats umsatz info <Spieler>");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats umsatz edit <Spieler> <Summe>");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats umsatz info <Spieler>");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats umsatz edit <Spieler> <Summe>");
         LabyMod.getInstance().displayMessageInChat("§3");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats holo create <Typ> <Holo-Name>");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats holo add <Holo-Name> <Zeile> <Jackpot>");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats holo reload <Holo-Name>");
-        LabyMod.getInstance().displayMessageInChat("§e/ggstats holo remove <Holo-Name>");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats holo create <Typ> <Holo-Name>");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats holo add <Holo-Name> <Zeile> <Jackpot>");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats holo reload <Holo-Name>");
+        LabyMod.getInstance().displayMessageInChat("§e/exestats holo remove <Holo-Name>");
         LabyMod.getInstance().displayMessageInChat("§4");
     }
 }

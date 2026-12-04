@@ -27,7 +27,12 @@
     - {total} = Insgesamter Wert der HGWs
 
 ### Ingame-Commands
-- /ggstats - Öffnet die Ingame-Command Übersicht
+- `/exestats` - Öffnet die Ingame-Command Übersicht
+- `/umsatz` - Top 10 Umsatz + Gesamtumsatz
+- `/umsatz <Spieler>` - Umsatz eines Spielers (auch Bedrock)
+- `/exestats umsatz info <Spieler>` / `/exestats umsatz edit <Spieler> <Summe>`
+- `/exestats jackpot add|edit|remove|list ...`
+- `/exestats holo create|add|reload|remove ...`
 
 ### Mitwirken
 

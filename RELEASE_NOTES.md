@@ -1,4 +1,6 @@
-## Umsatz-Addon 2.3.3
+## Umsatz-Addon 2.3.4
+
+**Neu: eigenes Icon** – ein Grundstück mit Haus und Gold-Münze statt dem Sandwich.
 
 **Neu: eigener Name.** In LabyMod heißt das Addon jetzt „Umsatz-Addon“ von exexx (basiert auf HoloStats von Doppelbemme).
 
@@ -16,4 +18,4 @@
 **Geändert: `/ggstats` heißt jetzt `/exestats`**
 - Alle Unterbefehle bleiben gleich, z. B. `/exestats holo reload <Holo-Name>`.
 
-**Installation:** `Umsatz-Addon-2.3.3.jar` nach `%appdata%\.minecraft\LabyMod\addons-1.8` kopieren und die alte HoloStats- bzw. Umsatz-Addon-.jar dort löschen (sonst lädt das Addon doppelt).
+**Installation:** `Umsatz-Addon-2.3.4.jar` nach `%appdata%\.minecraft\LabyMod\addons-1.8` kopieren und die alte HoloStats- bzw. Umsatz-Addon-.jar dort löschen (sonst lädt das Addon doppelt).

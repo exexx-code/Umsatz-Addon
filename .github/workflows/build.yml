@@ -26,9 +26,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Umsatz-Addon
-          path: build/libs/Umsatz-Addon-2.3.3.jar
+          path: build/libs/Umsatz-Addon-2.3.4.jar
       - name: Release mit der .jar
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "v2.3.3-build-${{ github.run_number }}" --target ${{ github.sha }} build/libs/Umsatz-Addon-2.3.3.jar --title "Version 2.3.3 (Build ${{ github.run_number }})" --notes-file RELEASE_NOTES.md --latest
+        run: gh release create "v2.3.4-build-${{ github.run_number }}" --target ${{ github.sha }} build/libs/Umsatz-Addon-2.3.4.jar --title "Version 2.3.4 (Build ${{ github.run_number }})" --notes-file RELEASE_NOTES.md --latest

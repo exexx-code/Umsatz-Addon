@@ -1,8 +1,7 @@
 {
   "uuid": "%uuid%",
   "name": "Umsatz-Addon",
-  "description": "Zählt den Umsatz aller Spieler (auch Bedrock) und zeigt ihn in Hologrammen auf GrieferGames. Basiert auf HoloStats von Doppelbemme.
-https://github.com/exexx-code/Umsatz-Addon",
+  "description": "Zählt den Umsatz aller Spieler (auch Bedrock) und zeigt ihn in Hologrammen auf GrieferGames. Basiert auf HoloStats von Doppelbemme.\nhttps://github.com/exexx-code/Umsatz-Addon",
   "author": "exexx",
   "version": 1,
   "category": 2,

@@ -1,4 +1,6 @@
-## HoloStats 2.3.2
+## Umsatz-Addon 2.3.3
+
+**Neu: eigener Name.** In LabyMod heißt das Addon jetzt „Umsatz-Addon“ von exexx (basiert auf HoloStats von Doppelbemme).
 
 **Neu: Bedrock-Spieler werden im Umsatz mitgezählt.**
 
@@ -14,4 +16,4 @@
 **Geändert: `/ggstats` heißt jetzt `/exestats`**
 - Alle Unterbefehle bleiben gleich, z. B. `/exestats holo reload <Holo-Name>`.
 
-**Installation:** `HoloStats-2.3.2.jar` nach `%appdata%\.minecraft\LabyMod\addons-1.8` kopieren und die alte HoloStats-.jar dort löschen.
+**Installation:** `Umsatz-Addon-2.3.3.jar` nach `%appdata%\.minecraft\LabyMod\addons-1.8` kopieren und die alte HoloStats- bzw. Umsatz-Addon-.jar dort löschen (sonst lädt das Addon doppelt).

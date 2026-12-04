@@ -5,7 +5,7 @@ plugins {
     id("dev.architectury.architectury-pack200") version "0.1.3"
 }
 
-version = "2.3.2"
+version = "2.3.3"
 java.toolchain.languageVersion.set(JavaLanguageVersion.of(8))
 
 loom {
@@ -26,6 +26,6 @@ dependencies {
 tasks.withType<JavaCompile> { options.encoding = "UTF-8" }
 
 tasks.remapJar {
-    archiveBaseName.set("HoloStats")
+    archiveBaseName.set("Umsatz-Addon")
     targetNamespace.set("official") // LabyMod läuft auf Vanilla-Namen, nicht auf Forge-Namen
 }

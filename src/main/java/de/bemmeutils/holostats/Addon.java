@@ -21,17 +21,13 @@ import net.minecraft.client.Minecraft;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.*;
-import java.util.concurrent.CopyOnWriteArrayList;
-import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
 
 public class Addon extends LabyModAddon {
-    // Velociraptor bricht Listener nach 1 s ab: Arbeit (Datei, Discord) läuft hier, ein Thread = Reihenfolge bleibt
-    public static final ExecutorService LISTENER_EXECUTOR = Executors.newSingleThreadExecutor();
     @Getter
-    private static List<String> commandQueue = new CopyOnWriteArrayList<>();
+    private static List<String> commandQueue = new ArrayList<>();
     private ScheduledExecutorService scheduler;
 
     @Getter

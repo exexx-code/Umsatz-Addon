@@ -1,7 +1,6 @@
 {
   "uuid": "%uuid%",
   "name": "HoloStats",
-  "mainClass": "de.bemmeutils.holostats.Addon",
   "description": "Ein Addon f\u00FCr Velociraptor zum Anzeigen von Statistiken in Hologramen auf Griefergames. \nhttps://github.com/BemmeUtils/HoloStats",
   "author": "Doppelbemme",
   "version": 1,

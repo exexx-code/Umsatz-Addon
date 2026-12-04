@@ -1,4 +1,6 @@
-## Umsatz-Addon 2.3.4
+## Umsatz-Addon 2.3.5
+
+**Fix: Velociraptor-Fehler „EventBus#post hat das Zeitlimit von 1000 Millisekunden überschritten“.** Kauf und Verkauf werden jetzt im Hintergrund verarbeitet (JSON speichern, Discord-Webhook). Dadurch bricht Velociraptor das Addon nicht mehr ab, und Jackpots, Holo-Updates und Discord-Nachrichten gehen bei größeren Ankäufen nicht mehr verloren.
 
 **Neu: eigenes Icon** – ein Grundstück mit Haus und Gold-Münze statt dem Sandwich.
 
@@ -18,4 +20,4 @@
 **Geändert: `/ggstats` heißt jetzt `/exestats`**
 - Alle Unterbefehle bleiben gleich, z. B. `/exestats holo reload <Holo-Name>`.
 
-**Installation:** `Umsatz-Addon-2.3.4.jar` nach `%appdata%\.minecraft\LabyMod\addons-1.8` kopieren und die alte HoloStats- bzw. Umsatz-Addon-.jar dort löschen (sonst lädt das Addon doppelt).
+**Installation:** `Umsatz-Addon-2.3.5.jar` nach `%appdata%\.minecraft\LabyMod\addons-1.8` kopieren und die alte HoloStats- bzw. Umsatz-Addon-.jar dort löschen (sonst lädt das Addon doppelt).

@@ -15,7 +15,10 @@ public class SellListener {
         String playerName = event.getPlayerName();
         String playerUuid = Helper.playerKey(event.getPlayerUUID(), playerName);
         double payAmount = event.getPayAmount();
+        Addon.LISTENER_EXECUTOR.execute(() -> handle(playerName, playerUuid, payAmount));
+    }
 
+    private void handle(String playerName, String playerUuid, double payAmount) {
         List<Wager> oldTop3 = Addon.getJsonUtil().getTop3Wagers();
 
         Wager wager = Addon.getJsonUtil().getWager(playerUuid);

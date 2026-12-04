@@ -20,6 +20,10 @@ public class PurchaseListener {
     public void onAfterPurchase(AfterPurchaseEvent event) {
         String playerName = event.getPlayerName();
         String playerUuid = event.getPlayerUUID();
+        Addon.LISTENER_EXECUTOR.execute(() -> handle(event, playerName, playerUuid));
+    }
+
+    private void handle(AfterPurchaseEvent event, String playerName, String playerUuid) {
         event.getAcceptedItems().forEach(item -> {
             Arrays.stream(item.getPrices())
                     .filter(price -> price.getAmount() == 1)
